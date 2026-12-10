@@ -36,15 +36,6 @@ School 21 graduate (**Business Systems Analyst**), studying MIS at **Webster Uni
 | **[Résumé site](https://github.com/Javharr/javhar-portfolio)** | React + Vite, deployed on Railway |
 | **[MockMate](https://mockmate-swart.vercel.app/)** | AI mock interview platform (Next.js) |
 
-### `~/activity`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/snake-dark.svg">
-  <img alt="Contribution snake" src="./dist/snake-light.svg" width="100%">
-</picture>
-
-<br>
-
 <p align="center">
   <a href="mailto:bohodirovjavhar@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=c9d1d9"/></a>
   <a href="https://t.me/javxarr"><img src="https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=c9d1d9"/></a>
